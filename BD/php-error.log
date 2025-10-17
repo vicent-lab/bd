@@ -1,0 +1,5 @@
+[02-Oct-2025 17:29:43 UTC] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\wamp64\www\Malaika\send_birthday_wishes.php on line 48
+[02-Oct-2025 17:29:43 UTC] PHP Stack trace:
+[02-Oct-2025 17:29:43 UTC] PHP   1. {main}() C:\wamp64\www\Malaika\send_birthday_wishes.php:0
+[02-Oct-2025 17:29:43 UTC] PHP   2. mail($to = 'lubegamat24@gmail.com', $subject = 'Birthday Wishes for Matthew from matthew', $message = '<html><body>\r\n        <h1>🎉 Happy Birthday Matthew! 🎂</h1>\r\n        <p><strong>matthew</strong> (lubegamat24@gmail.com) says:</p>\r\n        <blockquote>test</blockquote>\r\n    </body></html>', $additional_headers = 'From: Birthday Website <lubegamat24@gmail.com>\r\nReply-To: lubegamat24@gmail.com\r\nMIME-Version: 1.0\r\nContent-Type: text/html; charset=UTF-8\r\n') C:\wamp64\www\Malaika\send_birthday_wishes.php:48
+[02-Oct-2025 17:29:43 UTC] Email sending failed for: lubegamat24@gmail.com
